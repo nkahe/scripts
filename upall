@@ -55,7 +55,6 @@ if has ubi; then
     mkdir $HOME/.local/bin
   fi
   sudo ubi --project walles/moor --in /usr/local/bin
-  sudo ubi --project BurntSushi/ripgrep --in /usr/local/bin -e rg
   sudo ubi --project matheus-git/systemd-manager-tui --in /usr/local/bin
   ubi --project michel-kraemer/zsh-patina --in ~/.local/bin
 fi
