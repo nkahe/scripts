@@ -50,7 +50,7 @@ if ! has ubi; then
 fi
 
 if has ubi; then
-  echo "Updating moor and ripgrep with ubi to /usr/local/bin .."
+  echo "Updating executables with ubi.."
   if [[ ! -d  $HOME/.local/bin ]]; then
     mkdir $HOME/.local/bin
   fi
