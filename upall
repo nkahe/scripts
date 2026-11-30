@@ -1,6 +1,6 @@
 #!/bin/zsh
 
-# Update various software.
+# Update various software
 
 set -e
 
@@ -10,6 +10,11 @@ has() {
 
 if has dnf; then
   sudo dnf upgrade
+fi
+
+# Kitty terminal emulator
+if has curl; then
+  curl -L 'https://sw.kovidgoyal.net/kitty/installer.sh' | sh /dev/stdin launch=n
 fi
 
 # Flatpaks
@@ -64,10 +69,9 @@ if has bob; then
   bob update
 fi
 
-if has pip; then
-  pip install --upgrade termdown
-  pip install --upgrade thefuck
-fi
+# if has pip; then
+#   pip install --upgrade termdown
+# fi
 
 ## Zsh framework
 
